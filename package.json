@@ -1,0 +1,13 @@
+{
+  "name": "score-excel-generator-app",
+  "version": "1.0.0",
+  "description": "Server-side web application that generates an Excel file using xlsx-populate",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "xlsx-populate": "^1.21.0"
+  }
+}
